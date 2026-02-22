@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Sri Lanka</title>
+
+  <!-- CSS Libraries -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.4.1/css/glide.core.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <h1 data-aos="fade-down">Visit Sri Lanka</h1>
+    <p data-aos="fade-up">Wonder of Asia</p>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider" data-aos="fade-up">
+    <div class="glide">
+      <div class="glide__track" data-glide-el="track">
+        <ul class="glide__slides">
+          <li class="glide__slide"><img src="assets/Sigiriya.jpeg" alt="Sigiriya"></li>
+          <li class="glide__slide"><img src="assets/Ella.jpg" alt="Ella"></li>
+          <li class="glide__slide"><img src="assets/Galle.jpg" alt="Galle"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" data-aos="fade-up">
+    <h2>Beautiful Destinations</h2>
+    <div class="gallery-grid">
+      <a href="assets/kandy.jpg" data-lightbox="sl" data-title="Temple of the Tooth">
+        <img src="assets/kandy.jpg" alt="Kandy">
+      </a>
+
+      <a href="assets/mirissa-beach.jpg" data-lightbox="sl" data-title="Mirissa Beach">
+        <img src="assets/mirissa-beach.jpg" alt="Mirissa">
+      </a>
+
+      <a href="assets/Nuwara Eliya.jpg" data-lightbox="sl" data-title="Nuwara Eliya">
+        <img src="assets/Nuwara Eliya.jpg" alt="Nuwara Eliya">
+      </a>
+    </div>
+  </section>
+
+  <!-- MAP SECTION -->
+  <section class="map-section" data-aos="fade-up">
+    <h2>Explore the Map</h2>
+    <div id="map"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Libraries Used: AOS, Glide.js, Lightbox2, Leaflet.js</p>
+  </footer>
+
+  <!-- JS LIBRARIES (Correct Order) -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.4.1/glide.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- YOUR JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
